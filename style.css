@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.stopwatch {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: #333;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2a5298;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#display {
+    font-size: 48px;
+    margin: 20px 0;
+    color: #1e3c72;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    background: rgba(42, 82, 152, 0.1);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+button {
+    margin: 10px 5px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.start {
+    background: linear-gradient(45deg, #28a745, #20c997);
+    color: white;
+}
+
+.start:hover {
+    background: linear-gradient(45deg, #218838, #17a2b8);
+}
+
+.stop {
+    background: linear-gradient(45deg, #ffc107, #fd7e14);
+    color: white;
+}
+
+.stop:hover {
+    background: linear-gradient(45deg, #e0a800, #fd7e14);
+}
+
+.reset {
+    background: linear-gradient(45deg, #dc3545, #e83e8c);
+    color: white;
+}
+
+.reset:hover {
+    background: linear-gradient(45deg, #c82333, #dc3545);
+}
+
+.lap {
+    background: linear-gradient(45deg, #17a2b8, #6f42c1);
+    color: white;
+}
+
+.lap:hover {
+    background: linear-gradient(45deg, #138496, #5a32a3);
+}
+
+#laps {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#laps li {
+    background: rgba(42, 82, 152, 0.1);
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 10px;
+    color: #333;
+    font-weight: bold;
+}
